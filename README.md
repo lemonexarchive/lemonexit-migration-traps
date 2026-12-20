@@ -22,4 +22,6 @@ Do not assume every subscription moved with the card payments. PayPal subscripti
 
 Ship an app update that calls the new validation address before you retire the old one. Older builds in the wild will keep calling the old address, so keep it answering or redirecting until those versions fade out.
 
-LemonExit is our own project for handling this kind of migration and you can find it at https://lemonex-archive.pages.dev.
+LemonExit is our own project for handling this kind of migration and you can find it at https://lemonexit.pages.dev.
+
+Disclosure: I also built LemonExit, a local app with your own license server for existing keys: https://lemonexit.pages.dev
