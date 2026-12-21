@@ -25,3 +25,9 @@ Ship an app update that calls the new validation address before you retire the o
 LemonExit is our own project for handling this kind of migration and you can find it at https://lemonexit.pages.dev.
 
 Disclosure: I also built LemonExit, a local app with your own license server for existing keys: https://lemonexit.pages.dev
+
+## Free repository versus paid LemonExit
+
+This free repository contains only the migration notes above and `parity-check.mjs`, a read only checker that compares an old and a new license endpoint for the same key. It does not contain a license server, an importer, deployment code, or paid LemonExit code, and it does not move production data for you.
+
+LemonExit is the separate paid product for sellers who want the archive, audit, and continuity tooling described on its site instead of building and operating that migration themselves. Disclosure: I build and sell LemonExit. See https://lemonexit.pages.dev/?ref=gh
